@@ -1,0 +1,202 @@
+[
+  {
+    "id": "q01",
+    "query": "Python функция для проверки пароля через constant-time сравнение хеша",
+    "language": "python",
+    "category": "auth",
+    "positive_id": "py_auth_verify_password",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q02",
+    "query": "Java method that retries a database transaction after a deadlock",
+    "language": "java",
+    "category": "database",
+    "positive_id": "java_database_retry_deadlock",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q03",
+    "query": "Как в Python отправить JSON POST запрос в API endpoint",
+    "language": "python",
+    "category": "http",
+    "positive_id": "py_http_post_json_payload",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q04",
+    "query": "Java code to block path traversal when joining user paths",
+    "language": "java",
+    "category": "security",
+    "positive_id": "java_security_block_path_traversal",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q05",
+    "query": "Найти Python обработку 429 rate limit с Retry-After",
+    "language": "python",
+    "category": "http",
+    "positive_id": "py_http_retry_rate_limit",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q06",
+    "query": "Java function for writing an audit event for user action",
+    "language": "java",
+    "category": "logging",
+    "positive_id": "java_logging_audit_event",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q07",
+    "query": "Python код для атомарной записи JSON через временный файл",
+    "language": "python",
+    "category": "files",
+    "positive_id": "py_files_write_atomic_json",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q08",
+    "query": "Java parser for YAML front matter in Markdown",
+    "language": "java",
+    "category": "parsing",
+    "positive_id": "java_parsing_parse_frontmatter",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q09",
+    "query": "Как в Python удалить дубликаты и сохранить порядок элементов",
+    "language": "python",
+    "category": "collections",
+    "positive_id": "py_collections_deduplicate_order",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q10",
+    "query": "Java snippet to validate uploaded file extension with allowlist",
+    "language": "java",
+    "category": "validation",
+    "positive_id": "java_validation_validate_extension",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q11",
+    "query": "Python cache key from namespace and parameters",
+    "language": "python",
+    "category": "cache",
+    "positive_id": "py_cache_build_cache_key",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q12",
+    "query": "Java method to attach correlation id to log records",
+    "language": "java",
+    "category": "logging",
+    "positive_id": "java_logging_attach_correlation_id",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q13",
+    "query": "Python проверка CSRF token из формы",
+    "language": "python",
+    "category": "security",
+    "positive_id": "py_security_csrf_check",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q14",
+    "query": "Java code for soft delete user with deleted_at field",
+    "language": "java",
+    "category": "database",
+    "positive_id": "java_database_soft_delete_user",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q15",
+    "query": "Python parse command line arguments into options",
+    "language": "python",
+    "category": "parsing",
+    "positive_id": "py_parsing_parse_cli_args",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q16",
+    "query": "Java function for HTTP CORS headers in response",
+    "language": "java",
+    "category": "http",
+    "positive_id": "java_http_cors_headers",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q17",
+    "query": "Python блокировка аккаунта после многих failed login attempts",
+    "language": "python",
+    "category": "auth",
+    "positive_id": "py_auth_lock_account",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q18",
+    "query": "Java cache value should be returned only before TTL expires",
+    "language": "java",
+    "category": "cache",
+    "positive_id": "java_cache_ttl_get",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q19",
+    "query": "Python validate start date is not after end date",
+    "language": "python",
+    "category": "validation",
+    "positive_id": "py_validation_validate_date_range",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q20",
+    "query": "Java top K items by score ranking",
+    "language": "java",
+    "category": "collections",
+    "positive_id": "java_collections_top_k_items",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q21",
+    "query": "Python загрузить пары ключ значение из .env файла",
+    "language": "python",
+    "category": "files",
+    "positive_id": "py_files_load_env_file",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q22",
+    "query": "Java read API key from request header and validate storage",
+    "language": "java",
+    "category": "auth",
+    "positive_id": "java_auth_load_api_key",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q23",
+    "query": "Python redact passwords and tokens before writing logs",
+    "language": "python",
+    "category": "logging",
+    "positive_id": "py_logging_redact_secrets",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q24",
+    "query": "Java parse XML items from a feed",
+    "language": "java",
+    "category": "parsing",
+    "positive_id": "java_parsing_parse_xml_items",
+    "source": "self_curated_query_v1"
+  },
+  {
+    "id": "q25",
+    "query": "Python encrypt secret value before saving",
+    "language": "python",
+    "category": "security",
+    "positive_id": "py_security_encrypt_secret",
+    "source": "self_curated_query_v1"
+  }
+]
